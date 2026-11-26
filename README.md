@@ -4,6 +4,7 @@ Hi! I'm **Deepali Kumari**, a Computer Science and Data Analytics undergraduate 
 
 I enjoy working across frontend development, full-stack engineering, and AI-powered applications. I'm continuously learning, building projects, and exploring opportunities to grow as a Software Engineer.
 
+🌐 **Live Portfolio:** [Visit My Portfolio](https://deepali-portfolio-azure.vercel.app/)
 ## About Me
 
 - 🎓 B.Sc. (Hons.) Computer Science & Data Analytics — IIT Patna
